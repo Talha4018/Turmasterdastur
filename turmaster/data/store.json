@@ -1,0 +1,142 @@
+{
+  "users": [
+    {
+      "id": "usr-1795762167424-4a5d00d0",
+      "username": "talha",
+      "displayName": "Talha",
+      "role": "super_admin",
+      "passwordHash": "3b720ca016b59cf074c328cd28fc4b19:40feff307f8f49857ae494d86017f9bf1adebfe8ec59de9380a0508831665359cdf6096102b93b7d5dee9a811703ea382277ad2adfe9b0223b258b7136d157bd",
+      "active": true,
+      "createdAt": 1795762167486,
+      "createdBy": null
+    }
+  ],
+  "tournaments": [
+    {
+      "id": "trn-demo-kubok-2026",
+      "name": "Ochiq Kubok 2026",
+      "ownerId": "system",
+      "ownerName": "Bosh Tashkilotchi",
+      "players": [
+        {
+          "id": "p-demo-1",
+          "name": "Azizbek",
+          "initialRating": 1000,
+          "active": true,
+          "createdAt": 1795761631387
+        },
+        {
+          "id": "p-demo-2",
+          "name": "Dilshod",
+          "initialRating": 1000,
+          "active": true,
+          "createdAt": 1795761631388
+        },
+        {
+          "id": "p-demo-3",
+          "name": "Jasur",
+          "initialRating": 1000,
+          "active": true,
+          "createdAt": 1795761631389
+        },
+        {
+          "id": "p-demo-4",
+          "name": "Sardor",
+          "initialRating": 1000,
+          "active": true,
+          "createdAt": 1795761631390
+        },
+        {
+          "id": "p-demo-5",
+          "name": "Bekzod",
+          "initialRating": 1000,
+          "active": true,
+          "createdAt": 1795761631391
+        },
+        {
+          "id": "p-demo-6",
+          "name": "Otabek",
+          "initialRating": 1000,
+          "active": true,
+          "createdAt": 1795761631392
+        }
+      ],
+      "savedRounds": [
+        {
+          "roundNumber": 1,
+          "timestamp": 1795758031387,
+          "matches": [
+            {
+              "id": "m-demo-1",
+              "p1Id": "p-demo-1",
+              "p2Id": "p-demo-2",
+              "score1": "3",
+              "score2": "1",
+              "outcome": "p1"
+            },
+            {
+              "id": "m-demo-2",
+              "p1Id": "p-demo-3",
+              "p2Id": "p-demo-4",
+              "score1": "2",
+              "score2": "2",
+              "outcome": "draw"
+            },
+            {
+              "id": "m-demo-3",
+              "p1Id": "p-demo-5",
+              "p2Id": "p-demo-6",
+              "score1": "0",
+              "score2": "2",
+              "outcome": "p2"
+            }
+          ],
+          "byePlayerId": null,
+          "ratingDeltas": {
+            "p-demo-1": {
+              "before": 1000,
+              "after": 1016,
+              "delta": 16
+            },
+            "p-demo-2": {
+              "before": 1000,
+              "after": 984,
+              "delta": -16
+            },
+            "p-demo-3": {
+              "before": 1000,
+              "after": 1000,
+              "delta": 0
+            },
+            "p-demo-4": {
+              "before": 1000,
+              "after": 1000,
+              "delta": 0
+            },
+            "p-demo-5": {
+              "before": 1000,
+              "after": 984,
+              "delta": -16
+            },
+            "p-demo-6": {
+              "before": 1000,
+              "after": 1016,
+              "delta": 16
+            }
+          }
+        }
+      ],
+      "draftResult": null,
+      "settings": {
+        "winPoints": 3,
+        "drawPoints": 1,
+        "lossPoints": 0,
+        "byePoints": 1,
+        "kFactor": 32,
+        "defaultRating": 1000
+      },
+      "createdAt": 1795754431387,
+      "updatedAt": 1795758031387
+    }
+  ]
+}
